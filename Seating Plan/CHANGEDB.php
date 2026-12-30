@@ -711,3 +711,8 @@ UPDATE gibbonAction
     AND gibbonModuleID=(SELECT gibbonModuleID FROM gibbonModule
         WHERE name='Seating Plan')";
 ++$count;
+
+// v1.3.01
+$sql[$count][0] = "1.3.01";
+$sql[$count][1] = "-- Code only, nothing to update";
+++$count;

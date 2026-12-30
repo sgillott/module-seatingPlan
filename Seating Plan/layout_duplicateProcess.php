@@ -101,4 +101,11 @@ $URL = Url::fromHandlerRoute('fullscreen.php')
         ]
     );
 
+// Gibbon posts the Duplicate button through htmx, which would try to fit the
+// full screen page inside the list. This header makes the browser open it.
+if (!empty($_SERVER['HTTP_HX_REQUEST'])) {
+    header("HX-Redirect: {$URL}");
+    exit;
+}
+
 header("Location: {$URL}");

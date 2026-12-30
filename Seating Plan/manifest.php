@@ -33,7 +33,7 @@ $description = 'Graphical classroom seating plans. Draw a room, seat students '
 $entryURL    = 'seatingPlans.php';
 $type        = 'Additional';
 $category    = 'Learn';
-$version     = '1.3.00';
+$version     = '1.3.01';
 $author      = 'Steve Gillott';
 $url         = 'https://github.com/sgillott';
 

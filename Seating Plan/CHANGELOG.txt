@@ -3,6 +3,13 @@ Seating Plan
 Graphical classroom seating plans for Gibbon.
 
 
+v1.3.01
+--------
+Fixed
+  - Duplicate opens the copied layout again on Gibbon v30.0.05 and the
+    latest v31, instead of leaving an empty page.
+
+
 v1.3.00
 --------
 Added
